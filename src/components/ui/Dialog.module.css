@@ -1,0 +1,23 @@
+.dialog {
+  width: min(var(--modal-width), calc(100vw - var(--space-8)));
+  max-width: 100%;
+  max-height: calc(100dvh - var(--space-8));
+  overflow-y: auto;
+  margin: auto;
+  padding: var(--space-8);
+  border: var(--border-width) solid var(--color-ink);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: none;
+}
+
+.dialog::backdrop {
+  background-color: var(--color-overlay);
+}
+
+@media (max-width: 40rem) {
+  .dialog {
+    padding: var(--space-4);
+  }
+}

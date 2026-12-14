@@ -1,0 +1,71 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.inline {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+  column-gap: var(--space-4);
+  row-gap: var(--space-1);
+  align-items: center;
+}
+
+.label {
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  color: var(--color-ink);
+  line-height: var(--lh-normal);
+}
+
+.controlWrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.control {
+  width: 100%;
+  min-height: var(--control-height);
+  padding: var(--space-1) var(--space-3);
+  border: var(--border-width) solid var(--color-ink);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-size: var(--text-sm);
+  line-height: var(--lh-normal);
+}
+
+.control::placeholder {
+  color: var(--color-muted);
+}
+
+.control:disabled,
+.control[readonly] {
+  background-color: var(--color-neutral);
+  cursor: not-allowed;
+}
+
+.control[aria-invalid='true'] {
+  border-color: var(--color-error-text);
+}
+
+.message {
+  min-height: 1lh;
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--lh-normal);
+  color: var(--color-muted);
+}
+
+.errorMessage {
+  color: var(--color-error-text);
+}
+
+@media (max-width: 40rem) {
+  .inline {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

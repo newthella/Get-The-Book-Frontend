@@ -1,0 +1,19 @@
+.selectWrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.select {
+  appearance: none;
+  padding-right: var(--space-8);
+}
+
+.chevron {
+  position: absolute;
+  right: var(--space-2);
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  pointer-events: none;
+  color: var(--color-ink);
+}

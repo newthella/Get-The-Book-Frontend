@@ -1,0 +1,18 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-h1);
+  font-weight: var(--weight-bold);
+  line-height: var(--lh-tight);
+  color: var(--color-ink);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+}

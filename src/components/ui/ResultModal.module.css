@@ -1,0 +1,40 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-6);
+}
+
+.icon {
+  width: 5.5rem;
+  height: 5.5rem;
+  object-fit: contain;
+  margin-bottom: var(--space-2);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-alert);
+  font-weight: var(--weight-bold);
+  line-height: var(--lh-snug);
+  color: var(--color-ink);
+}
+
+.reason {
+  margin: 0;
+  font-size: var(--text-base);
+  font-weight: var(--weight-regular);
+  line-height: var(--lh-normal);
+  color: var(--color-muted);
+}
+
+.actions {
+  margin-top: var(--space-4);
+}
+
+.actionButton {
+  min-width: 7.5rem;
+  padding-inline: var(--space-6);
+}

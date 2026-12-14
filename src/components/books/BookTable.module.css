@@ -1,0 +1,78 @@
+.tableWrap {
+  width: 100%;
+  overflow-x: auto;
+  border: var(--border-width) solid var(--color-ink);
+  background-color: var(--color-surface);
+}
+
+.table {
+  width: 100%;
+  min-width: var(--table-min-width);
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+}
+
+.th,
+.td {
+  padding: var(--space-3) var(--space-2);
+  border: var(--border-width) solid var(--color-ink);
+  text-align: center;
+  vertical-align: middle;
+  overflow-wrap: break-word;
+}
+
+.table thead tr:first-child .th {
+  border-top: none;
+}
+
+.table tbody tr:last-child .td {
+  border-bottom: none;
+}
+
+.table tr > :first-child {
+  border-left: none;
+}
+
+.table tr > :last-child {
+  border-right: none;
+}
+
+.th {
+  background-color: var(--color-brand-tint);
+  font-size: var(--text-table-head);
+  font-weight: var(--weight-semibold);
+  line-height: var(--lh-table);
+  white-space: nowrap;
+}
+
+.description {
+  min-width: var(--table-desc-min-width);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: left;
+}
+
+.actions {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.statusCell {
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+  font-size: var(--text-base);
+  color: var(--color-muted);
+}
+
+.errorWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--color-error-text);
+}
